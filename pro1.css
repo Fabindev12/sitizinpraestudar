@@ -1,0 +1,65 @@
+*/centralizar .card /
+
+body {
+    background-color: black;
+}
+
+h1 {
+    color: hsl(0, 0%, 100%)
+}
+
+h2 {
+    font-size: 50px;
+}
+
+h2 {
+    color: hsl(0, 0%, 99%)
+}
+
+h1 {
+    font-size: 40px
+}
+
+.pai {
+    background-color: lch(57.73% 2.83 109.83);
+    height: 85vh;
+    display:flex ;
+    justify-content: center;
+}
+
+.card {
+    background-color: rgb(158, 27, 27);
+    border-radius: 20px;
+    width: 350px;
+    height: 300px;
+    display: flex;
+    flex-direction: column ;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao {
+    display: inline-block;
+
+    padding: 15px 30px;
+
+    background: linear-gradient(
+        90deg,
+        #6d35ff,
+        #9b6cff
+    );
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+
+    box-shadow:
+        0 8px 25px rgba(109, 53, 255, 0.3);
+}
+
